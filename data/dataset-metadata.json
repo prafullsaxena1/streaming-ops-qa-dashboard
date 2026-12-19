@@ -1,0 +1,18 @@
+{
+  "title": "Streaming Content Ops QA Benchmark (Synthetic)",
+  "subtitle": "Profile missing directors and countries, standardize duration fields, and track ",
+  "description": "A publication-ready analytics engineering portfolio project demonstrating how raw streaming catalog metadata is audited, standardized, and transformed into executive portfolio intelligence. Includes a 15-row synthetic dataset, a 4-cell Kaggle notebook, a dependency-free Python reconciliation QA script, and a complete Tableau Public blueprint comparing before/after null remediation alongside global content release velocity.\n\nNote: 100% synthetic/anonymized data safe for public analytics, Kaggle notebooks, and Tableau Public dashboards.",
+  "id": "prafullsaxena1/streaming-ops-qa-dashboard",
+  "licenses": [
+    {
+      "name": "CC0: Public Domain"
+    }
+  ],
+  "keywords": [
+    "Data Cleaning",
+    "Streaming Analytics",
+    "Data Quality",
+    "ETL",
+    "Tableau"
+  ]
+}
