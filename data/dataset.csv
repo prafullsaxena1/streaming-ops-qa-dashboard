@@ -1,0 +1,16 @@
+title_id,content_type,release_year,country_clean,director_status,primary_genre,duration_mins,qa_remediation_flag
+STR-1001,Movie,2024,United States,Present,Drama,118,Clean
+STR-1002,TV Show,2024,South Korea,Imputed_Studio,Thriller,52,Director_Imputed
+STR-1003,Movie,2023,India,Present,Action,134,Clean
+STR-1004,Movie,2022,United Kingdom,Present,Documentary,94,Clean
+STR-1005,TV Show,2024,Japan,Imputed_Studio,Animation,26,Director_Imputed
+STR-1006,Movie,2021,Spain,Present,Drama,105,Clean
+STR-1007,TV Show,2023,United States,Present,Comedy,30,Duration_Standardized
+STR-1008,Movie,2020,France,Present,Romance,99,Clean
+STR-1009,TV Show,2024,Brazil,Imputed_Studio,Crime,48,Country_And_Director_Imputed
+STR-1010,Movie,2022,Canada,Present,Sci-Fi,112,Clean
+STR-1011,Movie,2023,Germany,Present,Thriller,108,Duration_Standardized
+STR-1012,TV Show,2021,Mexico,Imputed_Studio,Drama,44,Director_Imputed
+STR-1013,Movie,2024,Australia,Present,Comedy,97,Clean
+STR-1014,TV Show,2023,United Kingdom,Present,Documentary,55,Duration_Standardized
+STR-1015,Movie,2020,Nigeria,Present,Drama,121,Country_Standardized
